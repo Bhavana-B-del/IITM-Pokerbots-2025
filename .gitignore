@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Competition engine (do not commit — organizer-provided, not owned by this repo)
+pkbot/
+config/
+engine/
+*.log
+
+# Logs / match outputs
+results/*.log
